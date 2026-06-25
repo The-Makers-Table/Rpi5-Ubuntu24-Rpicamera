@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# YOLO model weights (large binary files — download automatically on first run)
+*.pt
+*.onnx
+*.engine
+*.tflite
+*.ncnn
+
+# Captured images/videos
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.h264
+*.mjpeg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
