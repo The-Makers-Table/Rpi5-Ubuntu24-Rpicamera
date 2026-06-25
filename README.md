@@ -285,15 +285,6 @@ sudo apt --fix-broken install -y
 
 ---
 
-### Colors look cyan/teal
-
-The `imx708_wide` variant has no static calibration data in `libcamera-rpi`'s database, causing AWB to fail and produce a blue-green cast. Two options:
-
-1. **Switch to grayscale** (recommended for detection) — already done in `person_detection.py`
-2. **Fix AWB** — change `AwbMode` to `4` (Daylight) in the camera config
-
----
-
 ### Low FPS (< 5)
 
 Check if another process is using the camera:
@@ -363,4 +354,23 @@ rpi5_ubuntu_camera/
 
 ## License
 
-MIT License — free to use, modify, and distribute.
+This project — all scripts, documentation, and code in this repository — is released under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+You are free to use, modify, and distribute this project for personal or commercial purposes.
+
+---
+
+## Acknowledgements
+
+This project depends on the following open-source libraries:
+
+| Library | Author | License |
+|---------|--------|---------|
+| [libcamera](https://github.com/raspberrypi/libcamera) | Raspberry Pi Ltd & libcamera community | LGPL-2.1 |
+| [libpisp](https://github.com/raspberrypi/libpisp) | Raspberry Pi Ltd | BSD-2-Clause |
+| [rpicam-apps](https://github.com/raspberrypi/rpicam-apps) | Raspberry Pi Ltd | BSD-2-Clause |
+| [picamera2](https://github.com/raspberrypi/picamera2) | Raspberry Pi Ltd | BSD-2-Clause |
+| [ultralytics](https://github.com/ultralytics/ultralytics) | Ultralytics | AGPL-3.0 |
+| [OpenCV](https://github.com/opencv/opencv) | OpenCV team | Apache-2.0 |
+
+The precompiled Ubuntu packages for `libcamera-rpi`, `libpisp-rpi`, and `rpicam-apps-rpi` are provided by the [ppa:manajev/pi5-camera](https://launchpad.net/~manajev/+archive/ubuntu/pi5-camera) PPA — an unofficial repackaging maintained by the community.
